@@ -1,0 +1,107 @@
+Date : 2026-10-10 14:49:58
+Directory : d:\3rd sem
+Total : 60 files,  7455 codes, 189 comments, 1101 blanks, all 8745 lines
+
+Languages
++------------+------------+------------+------------+------------+------------+
+| language   | files      | code       | comment    | blank      | total      |
++------------+------------+------------+------------+------------+------------+
+| JSON       |          7 |      3,855 |          0 |          8 |      3,863 |
+| HTML       |         29 |      2,084 |         46 |        435 |      2,565 |
+| JavaScript |         19 |        922 |        143 |        339 |      1,404 |
+| PostCSS    |          5 |        594 |          0 |        319 |        913 |
++------------+------------+------------+------------+------------+------------+
+
+Directories
++-------------------------------------------------+------------+------------+------------+------------+------------+
+| path                                            | files      | code       | comment    | blank      | total      |
++-------------------------------------------------+------------+------------+------------+------------+------------+
+| .                                               |         60 |      7,455 |        189 |      1,101 |      8,745 |
+| . (Files)                                       |         11 |      3,386 |         15 |        175 |      3,576 |
+| 1                                               |          7 |        521 |         26 |        175 |        722 |
+| ASSESMENT1                                      |         12 |      1,476 |          0 |         88 |      1,564 |
+| ASSESMENT1 (Files)                              |          3 |      1,041 |          0 |         18 |      1,059 |
+| ASSESMENT1\public                               |          1 |        262 |          0 |         43 |        305 |
+| ASSESMENT1\public\css                           |          1 |        262 |          0 |         43 |        305 |
+| ASSESMENT1\views                                |          8 |        173 |          0 |         27 |        200 |
+| ASSESMENT1\views (Files)                        |          6 |        140 |          0 |         24 |        164 |
+| ASSESMENT1\views\partials                       |          2 |         33 |          0 |          3 |         36 |
+| ASSESMENT2                                      |          1 |         74 |         12 |         15 |        101 |
+| EXP3                                            |          3 |        364 |          5 |        185 |        554 |
+| bookpurchaseweb                                 |          3 |        326 |          3 |         38 |        367 |
+| exp1                                            |         10 |        553 |         30 |        195 |        778 |
+| exp2                                            |          1 |         40 |          7 |         22 |         69 |
+| exp4                                            |          1 |         44 |          8 |          7 |         59 |
+| experiment3                                     |          1 |         50 |          0 |         15 |         65 |
+| miniprresultcalc                                |          3 |         91 |          0 |          1 |         92 |
+| ser                                             |          7 |        530 |         83 |        185 |        798 |
+| ser (Files)                                     |          4 |        270 |         45 |        140 |        455 |
+| ser\fsdactivity                                 |          3 |        260 |         38 |         45 |        343 |
++-------------------------------------------------+------------+------------+------------+------------+------------+
+
+Files
++-------------------------------------------------+------------+------------+------------+------------+------------+
+| filename                                        | language   | code       | comment    | blank      | total      |
++-------------------------------------------------+------------+------------+------------+------------+------------+
+| d:\3rd sem\1\fsd1.css                           | PostCSS    |         99 |          0 |         92 |        191 |
+| d:\3rd sem\1\fsd1.html                          | HTML       |         44 |          6 |         38 |         88 |
+| d:\3rd sem\1\home.html                          | HTML       |         90 |          4 |         13 |        107 |
+| d:\3rd sem\1\page1.html                         | HTML       |         78 |          0 |          2 |         80 |
+| d:\3rd sem\1\page2.html                         | HTML       |         79 |          0 |          2 |         81 |
+| d:\3rd sem\1\page3.html                         | HTML       |         87 |          1 |          6 |         94 |
+| d:\3rd sem\1\script.js                          | JavaScript |         44 |         15 |         22 |         81 |
+| d:\3rd sem\ASSESMENT1\assesment1.js             | JavaScript |        104 |          0 |         16 |        120 |
+| d:\3rd sem\ASSESMENT1\package-lock.json         | JSON       |        914 |          0 |          1 |        915 |
+| d:\3rd sem\ASSESMENT1\package.json              | JSON       |         23 |          0 |          1 |         24 |
+| d:\3rd sem\ASSESMENT1\public\css\styles.css     | PostCSS    |        262 |          0 |         43 |        305 |
+| d:\3rd sem\ASSESMENT1\views\about.ejs           | HTML       |         35 |          0 |          4 |         39 |
+| d:\3rd sem\ASSESMENT1\views\contact.ejs         | HTML       |         17 |          0 |          4 |         21 |
+| d:\3rd sem\ASSESMENT1\views\error.ejs           | HTML       |         13 |          0 |          3 |         16 |
+| d:\3rd sem\ASSESMENT1\views\index.ejs           | HTML       |         37 |          0 |          5 |         42 |
+| d:\3rd sem\ASSESMENT1\views\partials\footer.ejs | HTML       |          9 |          0 |          2 |         11 |
+| d:\3rd sem\ASSESMENT1\views\partials\header.ejs | HTML       |         24 |          0 |          1 |         25 |
+| d:\3rd sem\ASSESMENT1\views\question-detail.ejs | HTML       |         18 |          0 |          5 |         23 |
+| d:\3rd sem\ASSESMENT1\views\questions.ejs       | HTML       |         20 |          0 |          3 |         23 |
+| d:\3rd sem\ASSESMENT2\ass2.js                   | JavaScript |         74 |         12 |         15 |        101 |
+| d:\3rd sem\EXP3\package.json                    | JSON       |         13 |          0 |          2 |         15 |
+| d:\3rd sem\EXP3\sers.html                       | HTML       |        302 |          5 |        167 |        474 |
+| d:\3rd sem\EXP3\server.js                       | JavaScript |         49 |          0 |         16 |         65 |
+| d:\3rd sem\bookpurchaseweb\form.html            | HTML       |         57 |          0 |          1 |         58 |
+| d:\3rd sem\bookpurchaseweb\mystr.html           | HTML       |        161 |          3 |         23 |        187 |
+| d:\3rd sem\bookpurchaseweb\structure.html       | HTML       |        108 |          0 |         14 |        122 |
+| d:\3rd sem\domevent.js                          | JavaScript |         11 |          4 |          8 |         23 |
+| d:\3rd sem\exp1\domevent.js                     | JavaScript |         11 |          4 |          8 |         23 |
+| d:\3rd sem\exp1\eventloop.js                    | JavaScript |         11 |          0 |          6 |         17 |
+| d:\3rd sem\exp1\fsd1.css                        | PostCSS    |         99 |          0 |         92 |        191 |
+| d:\3rd sem\exp1\fsd1.html                       | HTML       |         44 |          6 |         38 |         88 |
+| d:\3rd sem\exp1\greet.js                        | JavaScript |         10 |          0 |          6 |         16 |
+| d:\3rd sem\exp1\home.html                       | HTML       |         90 |          4 |         13 |        107 |
+| d:\3rd sem\exp1\page1.html                      | HTML       |         78 |          0 |          2 |         80 |
+| d:\3rd sem\exp1\page2.html                      | HTML       |         79 |          0 |          2 |         81 |
+| d:\3rd sem\exp1\page3.html                      | HTML       |         87 |          1 |          6 |         94 |
+| d:\3rd sem\exp1\script.js                       | JavaScript |         44 |         15 |         22 |         81 |
+| d:\3rd sem\exp2\exp2.js                         | JavaScript |         40 |          7 |         22 |         69 |
+| d:\3rd sem\exp4\exp4.js                         | JavaScript |         44 |          8 |          7 |         59 |
+| d:\3rd sem\experiment3\exp3basic.js             | JavaScript |         50 |          0 |         15 |         65 |
+| d:\3rd sem\fsd1.css                             | PostCSS    |         99 |          0 |         92 |        191 |
+| d:\3rd sem\fsd1.html                            | HTML       |         44 |          6 |         38 |         88 |
+| d:\3rd sem\greet.js                             | JavaScript |         10 |          0 |          6 |         16 |
+| d:\3rd sem\home.html                            | HTML       |         90 |          4 |         13 |        107 |
+| d:\3rd sem\miniprresultcalc\exp4.html           | HTML       |         19 |          0 |          1 |         20 |
+| d:\3rd sem\miniprresultcalc\experiment4.css     | PostCSS    |         35 |          0 |          0 |         35 |
+| d:\3rd sem\miniprresultcalc\experiment4.js      | JavaScript |         37 |          0 |          0 |         37 |
+| d:\3rd sem\package-lock.json                    | JSON       |      2,869 |          0 |          1 |      2,870 |
+| d:\3rd sem\package.json                         | JSON       |          9 |          0 |          1 |         10 |
+| d:\3rd sem\page1.html                           | HTML       |         78 |          0 |          2 |         80 |
+| d:\3rd sem\page2.html                           | HTML       |         79 |          0 |          2 |         81 |
+| d:\3rd sem\page3.html                           | HTML       |         87 |          1 |          6 |         94 |
+| d:\3rd sem\script.js                            | JavaScript |         10 |          0 |          6 |         16 |
+| d:\3rd sem\ser\fsdactivity\index.html           | HTML       |        130 |          5 |         19 |        154 |
+| d:\3rd sem\ser\fsdactivity\package.json         | JSON       |         14 |          0 |          1 |         15 |
+| d:\3rd sem\ser\fsdactivity\server.js            | JavaScript |        116 |         33 |         25 |        174 |
+| d:\3rd sem\ser\package.json                     | JSON       |         13 |          0 |          1 |         14 |
+| d:\3rd sem\ser\ser.js                           | JavaScript |        217 |         45 |        123 |        385 |
+| d:\3rd sem\ser\servercreate.js                  | JavaScript |         24 |          0 |         10 |         34 |
+| d:\3rd sem\ser\simpleser.js                     | JavaScript |         16 |          0 |          6 |         22 |
+| Total                                           |            |      7,455 |        189 |      1,101 |      8,745 |
++-------------------------------------------------+------------+------------+------------+------------+------------+

@@ -3,7 +3,27 @@
     "express": "^5.2.1",
     "graphql": "^16.14.2",
     "graphql-http": "^1.23.0",
+    "mongoose": "^9.13.2",
     "react-router-dom": "^7.18.2",
     "ruru": "^2.0.2"
-  }
+  },
+  "name": "3rd-sem",
+  "version": "1.0.0",
+  "description": "",
+  "main": "domevent.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jashnanand/3rdsem.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/jashnanand/3rdsem/issues"
+  },
+  "homepage": "https://github.com/jashnanand/3rdsem#readme"
 }
