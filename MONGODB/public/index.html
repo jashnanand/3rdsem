@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Student Records</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 40px; }
+    table { width: 100%; border-collapse: collapse; margin-top: 20px; }
+    th, td { border: 1px solid #ddd; padding: 10px; text-align: left; }
+    th { background-color: #f4f4f4; }
+  </style>
+</head>
+<body>
+
+  <h2>Student List from MongoDB</h2>
+  <table>
+    <thead>
+      <tr>
+        <th>Name</th>
+        <th>Age</th>
+        <th>Course</th>
+      </tr>
+    </thead>
+    <tbody id="studentTable">
+      <!-- Data from MongoDB will appear here -->
+    </tbody>
+  </table>
+
+  <script>
+    async function loadStudents() {
+      // 1. Fetch data from your existing Express route
+      const response = await fetch('/students');
+      const students = await response.json();
+
+      // 2. Put each student into the HTML table
+      const tableBody = document.getElementById('studentTable');
+      tableBody.innerHTML = '';
+
+      students.forEach(student => {
+        const row = `
+          <tr>
+            <td>${student.name}</td>
+            <td>${student.age}</td>
+            <td>${student.course}</td>
+          </tr>
+        `;
+        tableBody.innerHTML += row;
+      });
+    }
+
+    // Load data as soon as the page opens
+    loadStudents();
+  </script>
+
+</body>
+</html>

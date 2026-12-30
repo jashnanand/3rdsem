@@ -1,0 +1,39 @@
+const mongoose = require('mongoose');
+
+const MONGO_URI = process.env.MONGO_URI || 'mongodb://127.0.0.1:27017/studentDB';
+
+const studentSchema = new mongoose.Schema({
+  name: String,
+  age: Number,
+  branch: String,
+});
+
+const Student = mongoose.model('Student', studentSchema, 'students');
+
+async function runCrud() {
+  await mongoose.connect(MONGO_URI);
+
+  // Insert 5 records
+  const inserted = await Student.insertMany([
+    { name: 'Aarav', age: 19, branch: 'DS' },
+    { name: 'Diya', age: 21, branch: 'DS' },
+    { name: 'Rohan', age: 23, branch: 'CSE' },
+    { name: 'Meera', age: 20, branch: 'IT' },
+    { name: 'Kabir', age: 22, branch: 'DS' },
+  ]);
+  console.log('Inserted:', inserted.length);
+
+  // Find age > 20
+  const older = await Student.find({ age: { $gt: 20 } });
+  console.log('Age > 20:', older);
+
+  // Update one student's age using $set
+  await Student.updateOne({ name: 'Aarav' }, { $set: { age: 20 } });
+
+  // Delete one student
+  await Student.deleteOne({ name: 'Meera' });
+
+  await mongoose.disconnect();
+}
+
+runCrud().catch(console.error);
